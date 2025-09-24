@@ -1,0 +1,14 @@
+# API Keys Configuration
+# Copy this file to .env and add your actual API keys
+
+# OpenAI API Key (get from https://platform.openai.com/api-keys)
+OPENAI_API_KEY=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
+
+# Mistral API Key (get from https://console.mistral.ai/api-keys/)
+MISTRAL_API_KEY=q0f5bcySqno4ObwWkGeuq7mRQCQGYZUe
+
+# Google Gemini API Key (get from https://makersuite.google.com/app/apikey)
+GEMINI_API_KEY=AIzaSyAldpes5c48w2AxfcCAJJGqfU5ThhbzZnw
+
+# Optional: Set default model
+DEFAULT_MODEL=gemini-pro
